@@ -1,22 +1,22 @@
 {
-  "run_date": "2026-12-06 06:34:35",
-  "runtime_seconds": 104.07965564727783,
+  "run_date": "2026-12-13 12:48:42",
+  "runtime_seconds": 1579.4446365833282,
   "overall_status": "failure",
   "steps": [
     {
       "name": "01_scrape.py",
-      "status": "failed",
-      "duration": 101.88795328140259
+      "status": "success",
+      "duration": 1573.9386126995087
     },
     {
       "name": "02_clean.py",
-      "status": "skipped",
-      "duration": 0
+      "status": "success",
+      "duration": 0.482471227645874
     },
     {
       "name": "03_eda.py",
-      "status": "skipped",
-      "duration": 0
+      "status": "failed",
+      "duration": 2.1561548709869385
     },
     {
       "name": "04_export_json.py",
@@ -26,8 +26,8 @@
     {
       "name": "05_notify.py",
       "status": "success",
-      "duration": 2.189610719680786
+      "duration": 2.865553140640259
     }
   ],
-  "log_file": "/home/runner/work/HGHMNDSAnalysis/HGHMNDSAnalysis/logs/pipeline_20261206_063253.log"
+  "log_file": "/home/runner/work/HGHMNDSAnalysis/HGHMNDSAnalysis/logs/pipeline_20261213_122225.log"
 }
